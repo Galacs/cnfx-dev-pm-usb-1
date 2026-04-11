@@ -1518,7 +1518,7 @@
 			(uuid "98b40aaf-b08e-4e4f-b66a-78cb8bd8663b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_X2QFN-12_1.6x1.6mm_P0.4mm.step"
+		(model "/home/galacs/glcs-kicad-libraries/3dmodels/GLCS.3dshapes/RWB0012A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7443,7 +7443,7 @@
 			(uuid "ccb7bc4b-d2d5-4621-850d-8e1e297bff1b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
