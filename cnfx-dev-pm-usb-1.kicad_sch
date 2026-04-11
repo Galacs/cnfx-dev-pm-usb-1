@@ -3617,6 +3617,12 @@
 		(uuid "8044b70c-eb89-42dd-aae7-b1cd9dbcbf4f")
 	)
 	(junction
+		(at 123.19 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80e846d0-870b-4320-a998-80a1bdf1925e")
+	)
+	(junction
 		(at 186.69 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3815,6 +3821,16 @@
 			(type default)
 		)
 		(uuid "146afd2c-412b-4a6c-8f73-c0ac6a1a40a5")
+	)
+	(wire
+		(pts
+			(xy 113.03 78.74) (xy 114.3 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b8dcf88-c503-402b-827d-7f395ff3a2c7")
 	)
 	(wire
 		(pts
@@ -4025,6 +4041,16 @@
 			(type default)
 		)
 		(uuid "471ce6b0-d8db-45d8-95ae-5966618eb1a8")
+	)
+	(wire
+		(pts
+			(xy 121.92 78.74) (xy 123.19 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48516c28-eb1c-4901-acb9-ce889b1943f3")
 	)
 	(wire
 		(pts
@@ -4678,7 +4704,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 78.74) (xy 123.19 80.01)
+			(xy 123.19 77.47) (xy 123.19 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4818,6 +4844,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 80.01) (xy 113.03 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e82300af-c431-4f5a-bdc4-004807c7eee9")
+	)
+	(wire
+		(pts
 			(xy 72.39 72.39) (xy 72.39 80.01)
 		)
 		(stroke
@@ -4895,6 +4931,16 @@
 			(type default)
 		)
 		(uuid "f64e6e83-0fbf-4807-a209-750a37e1d564")
+	)
+	(wire
+		(pts
+			(xy 123.19 78.74) (xy 123.19 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7099fd3-4705-4c21-a43c-e0c7b0337ec4")
 	)
 	(wire
 		(pts
@@ -5593,7 +5639,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 123.19 78.74 0)
+		(at 123.19 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5603,7 +5649,7 @@
 		(dnp no)
 		(uuid "189954f8-e343-4afc-9db7-eb00c6af07b8")
 		(property "Reference" "#PWR09"
-			(at 123.19 82.55 0)
+			(at 123.19 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5614,7 +5660,7 @@
 			)
 		)
 		(property "Value" "+VDD_VBUS"
-			(at 123.444 74.93 0)
+			(at 123.698 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5624,7 +5670,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 78.74 0)
+			(at 123.19 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5635,7 +5681,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 78.74 0)
+			(at 123.19 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5646,7 +5692,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 123.19 78.74 0)
+			(at 123.19 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6188,6 +6234,129 @@
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
 					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 118.11 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38cabe07-3184-4f73-a63b-5aaf3104698f")
+		(property "Reference" "C6"
+			(at 114.808 74.168 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0u1"
+			(at 114.808 76.708 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 121.92 77.7748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 118.11 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics "
+			(at 118.11 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05B104KB54PNC"
+			(at 118.11 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 118.11 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C307331"
+			(at 118.11 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b35fc3dd-a967-4ffc-b59f-ab06c7bf818a")
+		)
+		(pin "2"
+			(uuid "b3bba8f3-05c1-40cc-81b3-e1ccc57c41f9")
+		)
+		(instances
+			(project "cnfx-dev-pm-usb-1"
+				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -9848,7 +10017,7 @@
 		(dnp no)
 		(uuid "c4000bab-b4d2-4014-8346-268934f4b037")
 		(property "Reference" "TP3"
-			(at 107.696 83.312 0)
+			(at 104.902 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10350,6 +10519,86 @@
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
 					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 113.03 80.01 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8b9be13-8485-4e21-8fe2-2e03fddebab2")
+		(property "Reference" "#PWR029"
+			(at 113.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 111.252 84.328 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be82b845-8310-49a3-98a7-38a69e80666d")
+		)
+		(instances
+			(project "cnfx-dev-pm-usb-1"
+				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
