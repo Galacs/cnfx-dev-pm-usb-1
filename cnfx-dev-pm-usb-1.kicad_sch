@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "021e6950-c297-4c2d-9c84-0cb0a2331df8")
 	(paper "A4")
+	(title_block
+		(title "CNFX Dev PM USB 1")
+		(date "2026-04-11")
+		(rev "01")
+		(company "Rémi Ait-Younes")
+	)
 	(lib_symbols
 		(symbol "74xGxx:74LVC1G02"
 			(exclude_from_sim no)
