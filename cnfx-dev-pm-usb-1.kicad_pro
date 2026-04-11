@@ -65,7 +65,16 @@
           "width": 0.359
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|154750010|87982759|879041bf-4eae-46af-bec9-daad3dcca400|c3366379-7fca-4b20-ab8d-00682ca0a551",
+          ""
+        ],
+        [
+          "clearance|154750010|92000000|879041bf-4eae-46af-bec9-daad3dcca400|a3e70c50-1345-4557-8503-43d1ab1fb503",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },

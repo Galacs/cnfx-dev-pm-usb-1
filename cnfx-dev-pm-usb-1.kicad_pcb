@@ -12240,7 +12240,7 @@
 		)
 	)
 	(barcode
-		(at 159.5 90 -180)
+		(at 159.250005 90 -180)
 		(layer "F.Mask")
 		(size 8.99999 9)
 		(text "https://www.youtube.com/watch?v=fC7oUOUEEi4")
