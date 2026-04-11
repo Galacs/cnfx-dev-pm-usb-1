@@ -4988,7 +4988,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fc883ee-8a1e-41f4-803b-9d66a89a2208")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR05"
 			(at 83.82 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5050,7 +5050,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR012")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -5068,7 +5068,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "140ec96c-49c5-4ba9-859c-e6646058effa")
-		(property "Reference" "D5"
+		(property "Reference" "D2"
 			(at 76.454 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5175,7 +5175,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "D5")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5193,7 +5193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "144a6cf2-379d-4c16-adad-b4250ee75166")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR07"
 			(at 88.9 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5255,7 +5255,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR010")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -5273,7 +5273,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1456fbd4-cb16-4603-9536-d3a23ed7d932")
-		(property "Reference" "C33"
+		(property "Reference" "C5"
 			(at 213.868 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5381,7 +5381,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "C33")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5399,7 +5399,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1722ad9b-d0da-4409-806d-16afb9568bb5")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR025"
 			(at 240.03 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5461,7 +5461,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR018")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -5479,7 +5479,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17795029-0ad8-4d0f-81ca-27b111c56b72")
-		(property "Reference" "R16"
+		(property "Reference" "R5"
 			(at 197.104 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5585,7 +5585,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "R16")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5602,7 +5602,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "189954f8-e343-4afc-9db7-eb00c6af07b8")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR09"
 			(at 123.19 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5662,7 +5662,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR06")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5680,7 +5680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e423d03-ea30-458e-bc7c-2e83f7c95f22")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR028"
 			(at 240.03 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5742,7 +5742,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR021")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -5759,7 +5759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "209797d9-7960-4ec4-ae4a-e44e94be03d8")
-		(property "Reference" "TP3"
+		(property "Reference" "TP2"
 			(at 91.44 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5821,7 +5821,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "TP3")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -5838,7 +5838,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2133f413-5154-4ae9-a9fe-8b101bcdb01a")
-		(property "Reference" "TP14"
+		(property "Reference" "TP1"
 			(at 63.246 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5944,7 +5944,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "TP14")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -6048,7 +6048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2743919f-0cc6-4cc9-b5d5-18df592a560e")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR010"
 			(at 123.19 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6110,7 +6110,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR014")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -6127,7 +6127,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2cfe0139-81db-4fa5-aa82-b0a89f6cf6da")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR020"
 			(at 201.93 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6187,7 +6187,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR08")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -6204,7 +6204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f647f46-075a-4222-ad54-f17acc81a4c2")
-		(property "Reference" "C32"
+		(property "Reference" "C4"
 			(at 182.372 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6312,7 +6312,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "C32")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6330,7 +6330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4186e75e-db52-41b6-ae3a-1edd6c9ce408")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR024"
 			(at 240.03 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6392,7 +6392,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR017")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6411,7 +6411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "497e7e24-b3b3-411c-bba5-e26ce976d559")
-		(property "Reference" "R17"
+		(property "Reference" "R6"
 			(at 200.66 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6519,7 +6519,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "R17")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -6537,7 +6537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c933b73-24e3-4f82-928c-8ad40af3696c")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR014"
 			(at 160.02 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6598,7 +6598,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR079")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -6615,7 +6615,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "4de29773-eda5-4c9a-acb1-9257591f238a")
-		(property "Reference" "C31"
+		(property "Reference" "C3"
 			(at 169.926 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6680,7 +6680,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "C31")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -6698,7 +6698,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5676679e-8bba-4dfd-905a-1006c76d94e8")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG02"
 			(at 90.805 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6759,7 +6759,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#FLG03")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -6776,7 +6776,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57390adc-5fbc-41f2-bc98-811f9f1300e8")
-		(property "Reference" "TP11"
+		(property "Reference" "TP5"
 			(at 164.592 68.326 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6882,7 +6882,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "TP11")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -6899,7 +6899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58e90642-6a74-48f7-abf9-a17e12691607")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR013"
 			(at 158.75 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6959,7 +6959,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR01")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -6977,7 +6977,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59c5199e-daa3-4274-9ce5-c5c3b58ee343")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG01"
 			(at 55.88 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -7038,7 +7038,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#FLG04")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -7056,7 +7056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6850133d-7598-4763-bb00-d42972233491")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR011"
 			(at 137.16 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7118,7 +7118,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR015")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -7136,7 +7136,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71427d61-aecc-45ee-9689-1c5a1315bde7")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR018"
 			(at 191.77 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7197,7 +7197,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR084")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -7214,7 +7214,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "737f08a8-2dd4-47a1-b3b5-93f634e76dba")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR03"
 			(at 62.23 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7274,7 +7274,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR05")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7292,7 +7292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75a38cbd-a48d-4f4c-9638-6bfbbc4b296a")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR022"
 			(at 215.9 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -7352,7 +7352,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR02")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7659,7 +7659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80c44615-3b96-4758-b486-93b2cf8128d8")
-		(property "Reference" "C30"
+		(property "Reference" "C2"
 			(at 159.004 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7767,7 +7767,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "C30")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -7785,7 +7785,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82fba987-9526-42de-98b5-a713cd745bc6")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR08"
 			(at 105.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7847,7 +7847,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR013")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -7865,7 +7865,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "860da468-dfae-4832-9daf-562128610c3a")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR02"
 			(at 57.15 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7927,7 +7927,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR09")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -7944,7 +7944,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87d8986d-5db3-4ffd-9a58-b410c9b85af7")
-		(property "Reference" "C27"
+		(property "Reference" "C1"
 			(at 77.216 76.962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8052,7 +8052,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "C27")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -8069,7 +8069,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89dc6f85-a386-4e4b-82b6-fc0740c08575")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 53.086 101.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8217,7 +8217,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -8320,7 +8320,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a82ebdf-53ee-4822-ba6b-a168e9b59b07")
-		(property "Reference" "TP1"
+		(property "Reference" "TP4"
 			(at 111.76 97.536 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8382,7 +8382,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "TP1")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -8400,7 +8400,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c2d4cec-7000-40a7-af27-cb6c1b312721")
-		(property "Reference" "R22"
+		(property "Reference" "R1"
 			(at 68.58 101.854 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8506,7 +8506,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "R22")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -8524,7 +8524,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d2d33a7-0d5f-44a6-a6cd-b782ec669eed")
-		(property "Reference" "U4"
+		(property "Reference" "U3"
 			(at 182.245 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8654,7 +8654,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "U4")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -8672,7 +8672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f32f03b-c2d6-45e2-b848-9b7dfc4a4779")
-		(property "Reference" "R19"
+		(property "Reference" "R3"
 			(at 131.572 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8780,7 +8780,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "R19")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -8884,7 +8884,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9392907e-cd80-4dd4-96a7-413ca8f219d2")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR04"
 			(at 64.77 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8946,7 +8946,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR011")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -8964,7 +8964,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93bcf9d8-2764-45a1-819e-f2c6ad82ecc0")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR019"
 			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9025,7 +9025,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR085")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -9043,7 +9043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "955e70a4-a9e6-4ceb-8140-ac5a34e668d0")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR026"
 			(at 240.03 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9105,7 +9105,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR019")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -9122,7 +9122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a980635-299e-4880-9d8d-6906fe10d23e")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR012"
 			(at 146.05 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9182,7 +9182,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR07")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9199,7 +9199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c1e2853-2a93-4774-9ea8-ba4e3a4fd383")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR01"
 			(at 55.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9259,7 +9259,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR03")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -9277,7 +9277,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ddc6a14-6978-494a-8b6f-7dd9595de5a1")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR017"
 			(at 186.69 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9338,7 +9338,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR083")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -9442,7 +9442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac759629-1e0e-4ba5-a4b3-45df847536bc")
-		(property "Reference" "R21"
+		(property "Reference" "R2"
 			(at 74.676 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9550,7 +9550,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "R21")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -9567,7 +9567,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aeac7dd1-3aa3-412e-aa90-1095ced25be7")
-		(property "Reference" "TP13"
+		(property "Reference" "TP6"
 			(at 186.69 96.012 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9673,7 +9673,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "TP13")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -9690,7 +9690,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b02f8002-765f-4ccd-87bc-22b70b6fa5d6")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR06"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9750,7 +9750,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR04")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -9768,7 +9768,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4dafbc6-4cdf-4f3c-a7b7-41e53344aef9")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR027"
 			(at 240.03 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9830,7 +9830,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR020")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -9847,7 +9847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4000bab-b4d2-4014-8346-268934f4b037")
-		(property "Reference" "TP2"
+		(property "Reference" "TP3"
 			(at 107.696 83.312 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9909,7 +9909,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "TP2")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -9927,7 +9927,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c45af520-b9f6-41f6-8d16-0b5071a8b05d")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR015"
 			(at 166.37 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9988,7 +9988,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR081")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -10006,7 +10006,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb439a7c-aa62-493e-adcf-d692bbe45e4e")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR021"
 			(at 210.82 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10067,7 +10067,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR087")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -10085,7 +10085,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cec3a326-e184-4886-bd85-f3a249990a66")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR016"
 			(at 179.07 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10146,7 +10146,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR082")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -10163,7 +10163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf8082ac-e28c-4305-8f75-292dca775883")
-		(property "Reference" "TP12"
+		(property "Reference" "TP7"
 			(at 199.644 68.326 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10269,7 +10269,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "TP12")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -10287,7 +10287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4809373-42ce-4d4d-b9db-c89830cd6f1e")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR023"
 			(at 240.03 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10349,7 +10349,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "#PWR016")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -10366,7 +10366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e33774db-3a7f-4c1b-a0ba-a03940e8f5b1")
-		(property "Reference" "D4"
+		(property "Reference" "D1"
 			(at 61.214 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10475,7 +10475,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "D4")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -10494,7 +10494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb981647-72a2-4b7c-9ab5-e6b60a9a1628")
-		(property "Reference" "R18"
+		(property "Reference" "R7"
 			(at 200.66 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10602,7 +10602,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "R18")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -10620,7 +10620,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed871ef5-4297-49a3-ada8-d943a96ee896")
-		(property "Reference" "R20"
+		(property "Reference" "R4"
 			(at 181.61 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10728,7 +10728,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "R20")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -10831,7 +10831,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbb13dc8-316c-43a1-be64-5679cf71abd9")
-		(property "Reference" "D26"
+		(property "Reference" "D4"
 			(at 183.388 108.966 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10950,7 +10950,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "D26")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -10968,7 +10968,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc5bd2e7-54de-4613-b69c-4d90b79c1473")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 250.19 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11036,7 +11036,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -11053,7 +11053,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc9ec3b8-1caa-40a8-99a3-cfc515ca4e2f")
-		(property "Reference" "D27"
+		(property "Reference" "D3"
 			(at 129.032 103.886 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11172,7 +11172,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "D27")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -11190,7 +11190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdc150bb-e420-4a03-817f-562df3af2e68")
-		(property "Reference" "JP2"
+		(property "Reference" "JP1"
 			(at 150.876 96.266 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11291,7 +11291,7 @@
 		(instances
 			(project "cnfx-dev-pm-usb-1"
 				(path "/021e6950-c297-4c2d-9c84-0cb0a2331df8"
-					(reference "JP2")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
